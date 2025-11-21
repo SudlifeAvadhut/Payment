@@ -1,0 +1,216 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\34883\\Desktop\\CGS\\Payment-App\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E1482144-B2C8-4411-9840-C1AC37D53055}|Payment.Api\\Payment.Api.csproj|c:\\users\\34883\\desktop\\cgs\\payment-app\\payment.api\\database\\paymentdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1482144-B2C8-4411-9840-C1AC37D53055}|Payment.Api\\Payment.Api.csproj|solutionrelative:payment.api\\database\\paymentdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1482144-B2C8-4411-9840-C1AC37D53055}|Payment.Api\\Payment.Api.csproj|c:\\users\\34883\\desktop\\cgs\\payment-app\\payment.api\\database\\dbmodels\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1482144-B2C8-4411-9840-C1AC37D53055}|Payment.Api\\Payment.Api.csproj|solutionrelative:payment.api\\database\\dbmodels\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1482144-B2C8-4411-9840-C1AC37D53055}|Payment.Api\\Payment.Api.csproj|c:\\users\\34883\\desktop\\cgs\\payment-app\\payment.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1482144-B2C8-4411-9840-C1AC37D53055}|Payment.Api\\Payment.Api.csproj|solutionrelative:payment.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1482144-B2C8-4411-9840-C1AC37D53055}|Payment.Api\\Payment.Api.csproj|c:\\users\\34883\\desktop\\cgs\\payment-app\\payment.api\\global\\serviceextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1482144-B2C8-4411-9840-C1AC37D53055}|Payment.Api\\Payment.Api.csproj|solutionrelative:payment.api\\global\\serviceextension.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1482144-B2C8-4411-9840-C1AC37D53055}|Payment.Api\\Payment.Api.csproj|c:\\users\\34883\\desktop\\cgs\\payment-app\\payment.api\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1482144-B2C8-4411-9840-C1AC37D53055}|Payment.Api\\Payment.Api.csproj|solutionrelative:payment.api\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1482144-B2C8-4411-9840-C1AC37D53055}|Payment.Api\\Payment.Api.csproj|c:\\users\\34883\\desktop\\cgs\\payment-app\\payment.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{E1482144-B2C8-4411-9840-C1AC37D53055}|Payment.Api\\Payment.Api.csproj|solutionrelative:payment.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1482144-B2C8-4411-9840-C1AC37D53055}|Payment.Api\\Payment.Api.csproj|c:\\users\\34883\\desktop\\cgs\\payment-app\\payment.api\\database\\dbmodels\\dailyreference.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1482144-B2C8-4411-9840-C1AC37D53055}|Payment.Api\\Payment.Api.csproj|solutionrelative:payment.api\\database\\dbmodels\\dailyreference.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\34883\\Desktop\\CGS\\Payment-App\\Payment.Api.DatabaseLayer\\Migrations\\20251121105734_added payment db and tables.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Payment.Api.DatabaseLayer\\Migrations\\20251121105734_added payment db and tables.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1482144-B2C8-4411-9840-C1AC37D53055}|Payment.Api\\Payment.Api.csproj|c:\\users\\34883\\desktop\\cgs\\payment-app\\payment.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{E1482144-B2C8-4411-9840-C1AC37D53055}|Payment.Api\\Payment.Api.csproj|solutionrelative:payment.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1482144-B2C8-4411-9840-C1AC37D53055}|Payment.Api\\Payment.Api.csproj|c:\\users\\34883\\desktop\\cgs\\payment-app\\payment.api\\appsettings.uat.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{E1482144-B2C8-4411-9840-C1AC37D53055}|Payment.Api\\Payment.Api.csproj|solutionrelative:payment.api\\appsettings.uat.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1482144-B2C8-4411-9840-C1AC37D53055}|Payment.Api\\Payment.Api.csproj|c:\\users\\34883\\desktop\\cgs\\payment-app\\payment.api\\appsettings.production.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{E1482144-B2C8-4411-9840-C1AC37D53055}|Payment.Api\\Payment.Api.csproj|solutionrelative:payment.api\\appsettings.production.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\34883\\Desktop\\CGS\\Payment-App\\Payment-UI\\src\\main.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Payment-UI\\src\\main.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "WeatherForecast.cs",
+              "DocumentMoniker": "C:\\Users\\34883\\Desktop\\CGS\\Payment-App\\Payment.Api\\WeatherForecast.cs",
+              "RelativeDocumentMoniker": "Payment.Api\\WeatherForecast.cs",
+              "ToolTip": "C:\\Users\\34883\\Desktop\\CGS\\Payment-App\\Payment.Api\\WeatherForecast.cs",
+              "RelativeToolTip": "Payment.Api\\WeatherForecast.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T12:22:26.119Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ServiceExtension.cs",
+              "DocumentMoniker": "C:\\Users\\34883\\Desktop\\CGS\\Payment-App\\Payment.Api\\Global\\ServiceExtension.cs",
+              "RelativeDocumentMoniker": "Payment.Api\\Global\\ServiceExtension.cs",
+              "ToolTip": "C:\\Users\\34883\\Desktop\\CGS\\Payment-App\\Payment.Api\\Global\\ServiceExtension.cs",
+              "RelativeToolTip": "Payment.Api\\Global\\ServiceExtension.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T12:18:49.659Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PaymentDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\34883\\Desktop\\CGS\\Payment-App\\Payment.Api\\Database\\PaymentDbContext.cs",
+              "RelativeDocumentMoniker": "Payment.Api\\Database\\PaymentDbContext.cs",
+              "ToolTip": "C:\\Users\\34883\\Desktop\\CGS\\Payment-App\\Payment.Api\\Database\\PaymentDbContext.cs",
+              "RelativeToolTip": "Payment.Api\\Database\\PaymentDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T12:05:27.481Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DailyReference.cs",
+              "DocumentMoniker": "C:\\Users\\34883\\Desktop\\CGS\\Payment-App\\Payment.Api\\Database\\DbModels\\DailyReference.cs",
+              "RelativeDocumentMoniker": "Payment.Api\\Database\\DbModels\\DailyReference.cs",
+              "ToolTip": "C:\\Users\\34883\\Desktop\\CGS\\Payment-App\\Payment.Api\\Database\\DbModels\\DailyReference.cs",
+              "RelativeToolTip": "Payment.Api\\Database\\DbModels\\DailyReference.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T12:04:59.017Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Payment.cs",
+              "DocumentMoniker": "C:\\Users\\34883\\Desktop\\CGS\\Payment-App\\Payment.Api\\Database\\DbModels\\Payment.cs",
+              "RelativeDocumentMoniker": "Payment.Api\\Database\\DbModels\\Payment.cs",
+              "ToolTip": "C:\\Users\\34883\\Desktop\\CGS\\Payment-App\\Payment.Api\\Database\\DbModels\\Payment.cs",
+              "RelativeToolTip": "Payment.Api\\Database\\DbModels\\Payment.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAwAgAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T12:04:46.768Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\34883\\Desktop\\CGS\\Payment-App\\Payment.Api\\Program.cs",
+              "RelativeDocumentMoniker": "Payment.Api\\Program.cs",
+              "ToolTip": "C:\\Users\\34883\\Desktop\\CGS\\Payment-App\\Payment.Api\\Program.cs",
+              "RelativeToolTip": "Payment.Api\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T10:40:17.365Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\34883\\Desktop\\CGS\\Payment-App\\Payment.Api\\appsettings.json",
+              "RelativeDocumentMoniker": "Payment.Api\\appsettings.json",
+              "ToolTip": "C:\\Users\\34883\\Desktop\\CGS\\Payment-App\\Payment.Api\\appsettings.json",
+              "RelativeToolTip": "Payment.Api\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-21T10:17:35.883Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "20251121105734_added payment db and tables.cs",
+              "DocumentMoniker": "C:\\Users\\34883\\Desktop\\CGS\\Payment-App\\Payment.Api.DatabaseLayer\\Migrations\\20251121105734_added payment db and tables.cs",
+              "RelativeDocumentMoniker": "Payment.Api.DatabaseLayer\\Migrations\\20251121105734_added payment db and tables.cs",
+              "ToolTip": "C:\\Users\\34883\\Desktop\\CGS\\Payment-App\\Payment.Api.DatabaseLayer\\Migrations\\20251121105734_added payment db and tables.cs",
+              "RelativeToolTip": "Payment.Api.DatabaseLayer\\Migrations\\20251121105734_added payment db and tables.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T10:57:34.541Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\34883\\Desktop\\CGS\\Payment-App\\Payment.Api\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "Payment.Api\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\34883\\Desktop\\CGS\\Payment-App\\Payment.Api\\appsettings.Development.json",
+              "RelativeToolTip": "Payment.Api\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAABPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-21T10:17:54.302Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "appsettings.UAT.json",
+              "DocumentMoniker": "C:\\Users\\34883\\Desktop\\CGS\\Payment-App\\Payment.Api\\appsettings.UAT.json",
+              "RelativeDocumentMoniker": "Payment.Api\\appsettings.UAT.json",
+              "ToolTip": "C:\\Users\\34883\\Desktop\\CGS\\Payment-App\\Payment.Api\\appsettings.UAT.json",
+              "RelativeToolTip": "Payment.Api\\appsettings.UAT.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-21T10:18:40.91Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "appsettings.Production.json",
+              "DocumentMoniker": "C:\\Users\\34883\\Desktop\\CGS\\Payment-App\\Payment.Api\\appsettings.Production.json",
+              "RelativeDocumentMoniker": "Payment.Api\\appsettings.Production.json",
+              "ToolTip": "C:\\Users\\34883\\Desktop\\CGS\\Payment-App\\Payment.Api\\appsettings.Production.json",
+              "RelativeToolTip": "Payment.Api\\appsettings.Production.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-21T10:18:38.19Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "main.ts",
+              "DocumentMoniker": "C:\\Users\\34883\\Desktop\\CGS\\Payment-App\\Payment-UI\\src\\main.ts",
+              "RelativeDocumentMoniker": "Payment-UI\\src\\main.ts",
+              "ToolTip": "C:\\Users\\34883\\Desktop\\CGS\\Payment-App\\Payment-UI\\src\\main.ts",
+              "RelativeToolTip": "Payment-UI\\src\\main.ts",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-11-21T09:54:54.195Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
